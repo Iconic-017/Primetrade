@@ -1,5 +1,7 @@
 # PrimeTrade (Assignment)
 
+**Backend repository:** **https://github.com/Iconic-017/Primetrade-backend**
+
 This repository contains a simple full-stack task management app (Backend + Frontend).
 
 - Backend: Express + MongoDB API (JWT auth)
